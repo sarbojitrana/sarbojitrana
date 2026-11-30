@@ -12,12 +12,12 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "d394077269d116418c4b758aed8f033ec4a546cf"
+    "sha": "7449ee912a021545f94242738722a3a54411fb06"
   },
   "brave/brave-browser": {
     "additions": 0,
     "deletions": 0,
-    "sha": "3a866a7ed435a0948c52a3cc40f34eaad94f2d2e"
+    "sha": "f851bef9a518c8701045850f7a245e4fa6d1977d"
   },
   "cloudflare/cloudflare-os": {
     "additions": 0,
@@ -37,7 +37,7 @@
   "grafana/grafana": {
     "additions": 0,
     "deletions": 0,
-    "sha": "e09ef249c60d25e6f2786122ec5cd606f9c9c44b"
+    "sha": "5ba96c87da937642554ee1f05081bc243ba0ffe7"
   },
   "hiero-ledger/hiero-sdk-js": {
     "additions": 0,
@@ -47,12 +47,12 @@
   "hiero-ledger/solo": {
     "additions": 0,
     "deletions": 0,
-    "sha": "26a457518827d1b97fb85b4226e17c5a15d391d7"
+    "sha": "19614438e128e8d9de9eb3484eb4a7f05c1ba9b5"
   },
   "infiniflow/ragflow": {
     "additions": 4551,
     "deletions": 819,
-    "sha": "70ed4c95d7eb4af7d893da7d340a4a02550a3b50"
+    "sha": "897e29e33f55f028ddef418f9c158c20bad749a5"
   },
   "keploy/writers-program": {
     "additions": 308,
@@ -62,7 +62,7 @@
   "mattermost/mattermost": {
     "additions": 0,
     "deletions": 0,
-    "sha": "bb899772282ba447d6c96b6c49045ca0f7ffba21"
+    "sha": "cec85ac22a7ede018abbb19dc36404fc8109fbae"
   },
   "obra/superpowers": {
     "additions": 0,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "c005ea0e5a88930af785ee0be04a212396df2c2a"
+    "sha": "a644f52e0f9b61febc241955530a949e56420cee"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
