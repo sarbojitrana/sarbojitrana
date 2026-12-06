@@ -12,7 +12,7 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "508bef485f84cde1475bc9b5268cc83a361fe00b"
+    "sha": "e6038d7a50c9221626c76f29888a337afde11810"
   },
   "brave/brave-browser": {
     "additions": 0,
@@ -22,7 +22,7 @@
   "cloudflare/cloudflare-os": {
     "additions": 0,
     "deletions": 0,
-    "sha": "c1bf4d74fc09937cb30da44e08b6ecf46824178b"
+    "sha": "2b51c1983aec2d6cf31822b8d540130f38c9aaf3"
   },
   "firstcontributions/first-contributions": {
     "additions": 0,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "6403e582f0e587880e6b3b650e9fbbf26f31715a"
+    "sha": "2f5e0a7198f1f3fcab6326cbfb10fd2626aaee78"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
