@@ -12,17 +12,17 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "4c9c2eceb933edfdb3b03ff010b447c488f9f283"
+    "sha": "f4c9f3993a674744501c8f8104c01f7c2d6370d8"
   },
   "brave/brave-browser": {
     "additions": 0,
     "deletions": 0,
-    "sha": "7465a1d389dcce187fd04ad0b327a17f89c692ae"
+    "sha": "d388cf49691907dbf66ab00856f1ab5b1bbb2626"
   },
   "cloudflare/cloudflare-os": {
     "additions": 0,
     "deletions": 0,
-    "sha": "2b51c1983aec2d6cf31822b8d540130f38c9aaf3"
+    "sha": "c1ba0ba4a2ed024bdb887040f6071fa2021b88cc"
   },
   "firstcontributions/first-contributions": {
     "additions": 0,
@@ -32,27 +32,27 @@
   "google-gemini/gemini-cli": {
     "additions": 0,
     "deletions": 0,
-    "sha": "8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6"
+    "sha": "1de1add13d43c8954474909086010fc0c8f9d35d"
   },
   "grafana/grafana": {
     "additions": 0,
     "deletions": 0,
-    "sha": "97d06fba949bfda2f735a28ac668431b4032f088"
+    "sha": "01c959ccb3ae8aa1b5e0d7c87e07c9376af55de8"
   },
   "hiero-ledger/hiero-sdk-js": {
     "additions": 0,
     "deletions": 0,
-    "sha": "96e5955fd3b4f5912315f85e6d40cf040a4bacaf"
+    "sha": "029d771387ac5beb63b333653b1af52f0ec3c6a1"
   },
   "hiero-ledger/solo": {
     "additions": 0,
     "deletions": 0,
-    "sha": "a76849c4648c86323e14bbf881b00bde4efbcd7a"
+    "sha": "5dec5bff8df1de68d0f6bde2bdc9983d41aa4d69"
   },
   "infiniflow/ragflow": {
     "additions": 4551,
     "deletions": 819,
-    "sha": "4b51c2b7e776b655ee4de7e3b58fa8200930a526"
+    "sha": "43ee1ef65c11b15f6979c7a487fed7cc47a3da98"
   },
   "keploy/writers-program": {
     "additions": 308,
@@ -62,7 +62,7 @@
   "mattermost/mattermost": {
     "additions": 0,
     "deletions": 0,
-    "sha": "54d229fba8c6f4d4688bc9102ad3f8b5aeb15740"
+    "sha": "e06d62fb8f80c98e7a3d362f1fd1df30a7bfec08"
   },
   "obra/superpowers": {
     "additions": 0,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "fa098140ad1fde78a9009c1eaa69065a27c66cc6"
+    "sha": "cb6c1469038bcf75a2e8bd6c5470b20810940951"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
