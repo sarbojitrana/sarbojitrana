@@ -12,17 +12,17 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "f4c9f3993a674744501c8f8104c01f7c2d6370d8"
+    "sha": "6b9ad39503b079b315cff2261a50a672d5f40d92"
   },
   "brave/brave-browser": {
     "additions": 0,
     "deletions": 0,
-    "sha": "d388cf49691907dbf66ab00856f1ab5b1bbb2626"
+    "sha": "2d931e654fa048cda35779efbb6f2721a202ebed"
   },
   "cloudflare/cloudflare-os": {
     "additions": 0,
     "deletions": 0,
-    "sha": "c1ba0ba4a2ed024bdb887040f6071fa2021b88cc"
+    "sha": "00a0b73cde929ae30623d5373c62e1ec12224d37"
   },
   "firstcontributions/first-contributions": {
     "additions": 0,
@@ -32,12 +32,12 @@
   "google-gemini/gemini-cli": {
     "additions": 0,
     "deletions": 0,
-    "sha": "1de1add13d43c8954474909086010fc0c8f9d35d"
+    "sha": "47337ee168e88a99efc7a3f88fefcb539156d9e6"
   },
   "grafana/grafana": {
     "additions": 0,
     "deletions": 0,
-    "sha": "01c959ccb3ae8aa1b5e0d7c87e07c9376af55de8"
+    "sha": "6ab73374178bef8b0b5ad5f1aa2d403ec532dea8"
   },
   "hiero-ledger/hiero-sdk-js": {
     "additions": 0,
@@ -47,12 +47,12 @@
   "hiero-ledger/solo": {
     "additions": 0,
     "deletions": 0,
-    "sha": "5dec5bff8df1de68d0f6bde2bdc9983d41aa4d69"
+    "sha": "91d6ebaddf19f6486821e5dc2fba33ac55e66df9"
   },
   "infiniflow/ragflow": {
     "additions": 4551,
     "deletions": 819,
-    "sha": "43ee1ef65c11b15f6979c7a487fed7cc47a3da98"
+    "sha": "e978d9a75751564a3cf1b88d28413ad94cd5cd72"
   },
   "keploy/writers-program": {
     "additions": 308,
@@ -62,7 +62,7 @@
   "mattermost/mattermost": {
     "additions": 0,
     "deletions": 0,
-    "sha": "e06d62fb8f80c98e7a3d362f1fd1df30a7bfec08"
+    "sha": "f6da64819250e7f0a4f1490f2aa50b943051836d"
   },
   "obra/superpowers": {
     "additions": 0,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "cb6c1469038bcf75a2e8bd6c5470b20810940951"
+    "sha": "cf628345ce74dc859c74bece61b2aab7010b3d99"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
