@@ -2,7 +2,7 @@
   "Jguer/yay": {
     "additions": 99,
     "deletions": 12,
-    "sha": "959f0d527e34de63cfba5ff0ec4d6ad6976055c6"
+    "sha": "99b95e6445e94b003124b6a2bb1f53a04479005c"
   },
   "KanishJebaMathewM/Truxify": {
     "additions": 187,
@@ -12,17 +12,17 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "0d85ba3e93c9fbc4145e5cd302e87e8c0afa9d32"
+    "sha": "0ed78df8939130ed444046107e7f253c63b128bf"
   },
   "brave/brave-browser": {
     "additions": 0,
     "deletions": 0,
-    "sha": "f82cb22dbbb8c6c691a54f620f4d93f843841fce"
+    "sha": "14352d9f4a57838fb3e22aa243b272a97d8c1e54"
   },
   "cloudflare/cloudflare-os": {
     "additions": 0,
     "deletions": 0,
-    "sha": "5faafb4512d24e8391038c1d60676ad0ca36e757"
+    "sha": "119c505d27b8815905d5912aed1dd8c73d336ac3"
   },
   "firstcontributions/first-contributions": {
     "additions": 0,
@@ -32,27 +32,27 @@
   "google-gemini/gemini-cli": {
     "additions": 0,
     "deletions": 0,
-    "sha": "1ae374fd57f77d95d0860c506b7e0c235cc0e085"
+    "sha": "a637190d501a37d2d25982944c2454512a9c1fee"
   },
   "grafana/grafana": {
     "additions": 0,
     "deletions": 0,
-    "sha": "5d0e5d40c8bc605caaddf57ab5d0016e71f445f1"
+    "sha": "c8534994fb1e19a942695ace2277eeae65cf2841"
   },
   "hiero-ledger/hiero-sdk-js": {
     "additions": 0,
     "deletions": 0,
-    "sha": "7203c928beef32e04e5a77b441b6499a8cfad18a"
+    "sha": "ea0e649ff9258f99b00b4baec09e7bdb50e8ced5"
   },
   "hiero-ledger/solo": {
     "additions": 0,
     "deletions": 0,
-    "sha": "91d6ebaddf19f6486821e5dc2fba33ac55e66df9"
+    "sha": "832ad6338b0805e1eb928f5abe3c52e80cc0f61b"
   },
   "infiniflow/ragflow": {
     "additions": 4551,
     "deletions": 819,
-    "sha": "5f94b7c168158d59e8a58fa5145fd6ddda3205ff"
+    "sha": "8759b7fc7b356d5087ac6d166c4519be046af3df"
   },
   "keploy/writers-program": {
     "additions": 308,
@@ -62,7 +62,7 @@
   "mattermost/mattermost": {
     "additions": 0,
     "deletions": 0,
-    "sha": "4ef7ccfb1431c347ee8b1393e62b07efcbe0f478"
+    "sha": "08e140837fc499e42ee8209773f161bd69ffd246"
   },
   "obra/superpowers": {
     "additions": 0,
@@ -72,7 +72,7 @@
   "python/mypy": {
     "additions": 0,
     "deletions": 0,
-    "sha": "f959c661e78f3c8eb72b309f280d651e19c4938f"
+    "sha": "1f882d03ebc7866265cd8ff2b4a30d0c7cc81543"
   },
   "sarbojitrana/Best_Dp_Problems": {
     "additions": 1628,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "8516223a2d65de8e9bd5720568af9ea83e081f17"
+    "sha": "59eb9d5d937b29033b432cfa49308a9c825cf809"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
