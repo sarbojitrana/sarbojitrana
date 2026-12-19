@@ -12,7 +12,7 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "e4f2bf4c123b5a08e6cf1f4ceabadaa181afe37b"
+    "sha": "9a2fdacc18615ff651284d0afbf462f210b31aa3"
   },
   "brave/brave-browser": {
     "additions": 0,
@@ -62,7 +62,7 @@
   "mattermost/mattermost": {
     "additions": 0,
     "deletions": 0,
-    "sha": "ad500d6569ac3451c090f0e7c51de619d13ff505"
+    "sha": "681411d0246d083ae5eac4b472e30da5596c4be5"
   },
   "obra/superpowers": {
     "additions": 0,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "a272eef3f36a7cb56d475bd53b835b60052d7ccb"
+    "sha": "eb0688a67974aebbaa1a38604090a98034d82c51"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
