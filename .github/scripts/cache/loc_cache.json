@@ -12,12 +12,12 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "9a2fdacc18615ff651284d0afbf462f210b31aa3"
+    "sha": "19ff869eb4d12117c3646d93757949bd9daf6996"
   },
   "brave/brave-browser": {
     "additions": 0,
     "deletions": 0,
-    "sha": "0696e81a9933d802e476b6effedc1b332e128292"
+    "sha": "a5806a1d9826dd20e23e2ac09de8b413130e768b"
   },
   "cloudflare/cloudflare-os": {
     "additions": 0,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "eb0688a67974aebbaa1a38604090a98034d82c51"
+    "sha": "a06f28f0bb19d75c0a93a8f05947f3f44ffb05e0"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
