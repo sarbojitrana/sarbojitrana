@@ -12,17 +12,17 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "13a2f6900ff62250187e3ab97bd220a085069ac7"
+    "sha": "46f47afc76b53a470dac47d04881626c4bbfe2b8"
   },
   "brave/brave-browser": {
     "additions": 0,
     "deletions": 0,
-    "sha": "fce0f6a1e6a2ebd90b471f04b9a2ba3b7dbae350"
+    "sha": "a69e968e22508e8bcf3fa83f10d2f2eb3cdd2e74"
   },
   "cloudflare/cloudflare-os": {
     "additions": 0,
     "deletions": 0,
-    "sha": "d66b51e94d156ef4bbf97de4027060563e2c2e8e"
+    "sha": "0d5a57222cb4494ca6d8f179199a0d30526eb989"
   },
   "firstcontributions/first-contributions": {
     "additions": 0,
@@ -37,22 +37,22 @@
   "grafana/grafana": {
     "additions": 0,
     "deletions": 0,
-    "sha": "7eebc8724258823de6726fc8b64567ebb24e7a68"
+    "sha": "444ac51a8bf152540ceb2295c665c378e9c28248"
   },
   "hiero-ledger/hiero-sdk-js": {
     "additions": 0,
     "deletions": 0,
-    "sha": "8acdb54be08d93673981444d3de426d7b2b2740e"
+    "sha": "bc4bc7e836f96a1bc097365e06c97586d733be40"
   },
   "hiero-ledger/solo": {
     "additions": 0,
     "deletions": 0,
-    "sha": "c642e22cde7376ff4d4a7d95202d27d038a6265f"
+    "sha": "a09a9e9620cc820b66a8fb756b2d9d3bcccec5df"
   },
   "infiniflow/ragflow": {
     "additions": 4551,
     "deletions": 819,
-    "sha": "8ed12d03713f18d78ff6a5f6a55a5834c2d424b1"
+    "sha": "df9bee34a6bfae5c2adc154c81185233f05e221a"
   },
   "keploy/writers-program": {
     "additions": 308,
@@ -62,7 +62,7 @@
   "mattermost/mattermost": {
     "additions": 0,
     "deletions": 0,
-    "sha": "909513e958230e26a2f5652025b686dbfca6e036"
+    "sha": "7ff6f0c748335b390e5bce70c19e7bb1c6f8db0b"
   },
   "obra/superpowers": {
     "additions": 0,
@@ -72,7 +72,7 @@
   "python/mypy": {
     "additions": 0,
     "deletions": 0,
-    "sha": "17e20772a221097ec8b57846f45d3ab45a2bc04f"
+    "sha": "1d182d47b9c9fce41c7e87b10db022dccc7550ea"
   },
   "sarbojitrana/Best_Dp_Problems": {
     "additions": 1628,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "68f25a6969151426deb7ca7ef24b0d67b07a1a2b"
+    "sha": "7e8a563efbc358842240725cdc6f07fc5f2cc459"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
