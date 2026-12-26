@@ -12,7 +12,7 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "727d946a1072ff37eed6d0403c8188cc3023ea2a"
+    "sha": "9e33f32c9e0c54bea226eb6fa8109e0d1e5dd91f"
   },
   "brave/brave-browser": {
     "additions": 0,
@@ -52,7 +52,7 @@
   "infiniflow/ragflow": {
     "additions": 4551,
     "deletions": 819,
-    "sha": "229eb4dcff41d67b3548c4960edbb5e2cf904054"
+    "sha": "03efdff6e74dd460f9ddf7f9defcb1b4100a6167"
   },
   "keploy/writers-program": {
     "additions": 308,
@@ -62,7 +62,7 @@
   "mattermost/mattermost": {
     "additions": 0,
     "deletions": 0,
-    "sha": "c04cbd5d33c04daac7c733f997586e9df5b7b07f"
+    "sha": "9af3ac39243bc34db1b46cc40e199031cba0856a"
   },
   "obra/superpowers": {
     "additions": 0,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "e2d84350c418613ba60cee19e67a3a514bf1ca98"
+    "sha": "81fa41edcb1e103ef78716c65c55b16d3de86553"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
