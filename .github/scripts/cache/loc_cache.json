@@ -12,7 +12,7 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "9e33f32c9e0c54bea226eb6fa8109e0d1e5dd91f"
+    "sha": "afb85be119870b8c374b5534c70fc2781b4c1c9f"
   },
   "brave/brave-browser": {
     "additions": 0,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "81fa41edcb1e103ef78716c65c55b16d3de86553"
+    "sha": "8d429565b9fca0f16667985d63d4d7ccb514783e"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
