@@ -12,12 +12,12 @@
   "appwrite/appwrite": {
     "additions": 0,
     "deletions": 0,
-    "sha": "347b75a5680369f1cb7dd6dc46e67b13afcedc5d"
+    "sha": "451899d585fa73ce981b3d9bef9ce115ca7eb3ba"
   },
   "brave/brave-browser": {
     "additions": 0,
     "deletions": 0,
-    "sha": "b3222a42a90d66b97f2dcb5b849231fc779c0e32"
+    "sha": "a6d9a576088f6e1464f8fc340404c2e6c0e7d698"
   },
   "cloudflare/cloudflare-os": {
     "additions": 0,
@@ -52,7 +52,7 @@
   "infiniflow/ragflow": {
     "additions": 4551,
     "deletions": 819,
-    "sha": "ede0799eefc7231498012a309b0cfc75c3f14d9f"
+    "sha": "da456d7762a53f10a5a5c45acc754d0c737d71ba"
   },
   "keploy/writers-program": {
     "additions": 308,
@@ -72,7 +72,7 @@
   "python/mypy": {
     "additions": 0,
     "deletions": 0,
-    "sha": "01be70e65c090a4943319094d5266d6ecd6580d6"
+    "sha": "cc49bfe06df75fbc060d5557372f5aa4ef56befa"
   },
   "sarbojitrana/Best_Dp_Problems": {
     "additions": 1628,
@@ -212,7 +212,7 @@
   "sarbojitrana/sarbojitrana": {
     "additions": 303,
     "deletions": 156,
-    "sha": "392e2b6882e3704c62a8b5b912d48b9f60d4e556"
+    "sha": "f1be584e802c6cbb2c8ed9c3b80ad4e23645b18c"
   },
   "sarbojitrana/service_setup_scripts": {
     "additions": 198,
